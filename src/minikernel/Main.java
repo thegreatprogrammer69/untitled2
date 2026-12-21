@@ -39,7 +39,6 @@ public class Main {
         System.out.println("\nComputer: " + computer.getName());
         System.out.printf("RAM: %d MB, %d MHz%n", memory.getCapacity(), memory.getFrequency());
 
-        // Display an object's state before and after a setter call.
         System.out.printf("Before rename: %s%n", terminal.getName());
         terminal.setName("System Terminal");
         System.out.printf("After rename:  %s%n", terminal.getName());
