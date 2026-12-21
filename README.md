@@ -7,10 +7,6 @@
 ║                                                 ║
 ║               PROGRAMMING IS DEAD               ║
 ║                                                 ║
-║                   1843 — 2026                   ║
-║                                                 ║
-║             (quote (rest in peace))             ║
-║                                                 ║
 ║                  ────  ◆  ────                 ║
 ║                                                 ║
 ║         Rust  ·  Go  ·  Java  ·  Python         ║
