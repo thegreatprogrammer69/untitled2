@@ -3,7 +3,7 @@
 ║ λ                                             λ ║
 ║         C++  ·  Delphi  ·  Lisp  ·  PHP         ║
 ║                                                 ║
-║                  ────  ◆  ────                  ║
+║                  ────  ◆  ────                 ║
 ║                                                 ║
 ║               PROGRAMMING IS DEAD               ║
 ║                                                 ║
@@ -11,7 +11,7 @@
 ║                                                 ║
 ║             (quote (rest in peace))             ║
 ║                                                 ║
-║                  ────  ◆  ────                  ║
+║                  ────  ◆  ────                 ║
 ║                                                 ║
 ║         Rust  ·  Go  ·  Java  ·  Python         ║
 ║ λ                                             λ ║
